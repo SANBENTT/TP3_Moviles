@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/cargar">
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.tp3_moviles.ui.slideshow.SlideshowFragment"
+        android:label="@string/menu_slideshow"
+        tools:layout="@layout/fragment_slideshow" >
+    </fragment>
+    <fragment
+        android:id="@+id/listar"
+        android:name="com.example.tp3_moviles.ui.Listar.Listar"
+        android:label="Lista"
+        tools:layout="@layout/fragment_listar" >
+        <action
+            android:id="@+id/cargar"
+            app:destination="@id/cargar" />
+    </fragment>
+    <fragment
+        android:id="@+id/cargar"
+        android:name="com.example.tp3_moviles.ui.cargar.Cargar"
+        android:label="Cargar"
+        tools:layout="@layout/fragment_cargar" >
+        <action
+            android:id="@+id/action_homeFragment2_to_listar"
+            app:destination="@id/listar" />
+    </fragment>
+</navigation>
