@@ -29,4 +29,19 @@
             android:id="@+id/action_homeFragment2_to_listar"
             app:destination="@id/listar" />
     </fragment>
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.tp3_moviles.ui.home.HomeFragment"
+        android:label="Buscar Producto"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_detalleDelProducto"
+            app:destination="@id/detalleDelProducto" />
+    </fragment>
+    <fragment
+        android:id="@+id/detalleDelProducto"
+        android:name="com.example.tp3_moviles.ui.home.DetalleDelProducto"
+        android:label="Modifar un Producto"
+        tools:layout="@layout/fragment_detalle_del_producto" >
+    </fragment>
 </navigation>

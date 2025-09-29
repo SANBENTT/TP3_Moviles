@@ -13,6 +13,10 @@
             android:icon="@drawable/lista"
             android:title="@string/productos" />
         <item
+            android:id="@+id/homeFragment"
+            android:icon="@drawable/modificar"
+            android:title="@string/modificar" />
+        <item
             android:id="@+id/nav_slideshow"
             android:icon="@drawable/salir"
             android:title="@string/menu_slideshow" />
